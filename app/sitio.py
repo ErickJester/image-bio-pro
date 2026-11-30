@@ -23,14 +23,14 @@ ALIADOS = [
         'Universidad Autónoma Metropolitana Unidad Iztapalapa',
         'Investigadora Nacional Nivel I del SNI',
     ]},
-    {"nombre": 'Dr. Saúl Jiménez Jiménez', "foto": 'aliados/sin-foto.svg', "scholar": 'https://scholar.google.com/citations?user=agAT9vQAAAAJ&hl=es', "lineas": [
-        'Responsable del desarrollo del sitio web y del modelo de inteligencia artificial de BioImage-Repro UAM',
-        'Investigador posdoctoral SECIHTI en la Universidad Autónoma Metropolitana, Unidad Iztapalapa',
-        'Departamento de Química',
-        'División de Ciencias Básicas e Ingeniería',
-        'Universidad Autónoma Metropolitana Unidad Iztapalapa',
-        'Candidato a Investigador Nacional del SNI',
-    ]},
+    # {"nombre": 'Dr. Saúl Jiménez Jiménez', "foto": 'aliados/sin-foto.svg', "scholar": 'https://scholar.google.com/citations?user=agAT9vQAAAAJ&hl=es', "lineas": [
+    #     'Responsable del desarrollo del sitio web y del modelo de inteligencia artificial de BioImage-Repro UAM',
+    #     'Investigador posdoctoral SECIHTI en la Universidad Autónoma Metropolitana, Unidad Iztapalapa',
+    #     'Departamento de Química',
+    #     'División de Ciencias Básicas e Ingeniería',
+    #     'Universidad Autónoma Metropolitana Unidad Iztapalapa',
+    #     'Candidato a Investigador Nacional del SNI',
+    # ]},
     {"nombre": 'Dra. Edith Arenas Ríos', "foto": 'aliados/edith-arenas-rios.jpg', "scholar": None, "lineas": [
         'Colaboradora',
         'Directora de la División de Ciencias Biológicas y de la Salud',
@@ -160,20 +160,20 @@ ALIADOS = [
         'Unidad de Innovación y Desarrollo Farmacéutico. Centro Interdisciplinario de Medicina Predictiva, ITEMS',
         'Instituto Tecnológico y de Estudios Superiores de Monterrey',
     ]},
-    {"nombre": 'Dr. Juan Villegas Cortez', "foto": 'aliados/juan-villegas-cortez.jpg', "scholar": None, "lineas": [
-        'Colaborador',
-        'Profesor Titular de Carrera Nivel C de Tiempo Completo',
-        'Departamento de Sistemas',
-        'División de Ciencias Básicas e Ingeniería',
-        'Nivel I del SNII',
-    ]},
-    {"nombre": 'Gerardo Mejía Hernández', "foto": 'aliados/gerardo-mejia-hernandez.jpeg', "scholar": None, "lineas": [
-        'Colaborador',
-    ]},
-    {"nombre": 'Biól. Isaac Emanuel Mani Arellano', "foto": 'aliados/isaac-emanuel-mani-arellano.jpeg', "pos": "50% 75%", "scholar": None, "lineas": [
-        'Colaborador',
-        'Estudiante',
-    ]},
+    # {"nombre": 'Dr. Juan Villegas Cortez', "foto": 'aliados/juan-villegas-cortez.jpg', "scholar": None, "lineas": [
+    #     'Colaborador',
+    #     'Profesor Titular de Carrera Nivel C de Tiempo Completo',
+    #     'Departamento de Sistemas',
+    #     'División de Ciencias Básicas e Ingeniería',
+    #     'Nivel I del SNII',
+    # ]},
+    # {"nombre": 'Gerardo Mejía Hernández', "foto": 'aliados/gerardo-mejia-hernandez.jpeg', "scholar": None, "lineas": [
+    #     'Colaborador',
+    # ]},
+    # {"nombre": 'Biól. Isaac Emanuel Mani Arellano', "foto": 'aliados/isaac-emanuel-mani-arellano.jpeg', "pos": "50% 75%", "scholar": None, "lineas": [
+    #     'Colaborador',
+    #     'Estudiante',
+    # ]},
 ]
 
 INFOGRAFIAS = [

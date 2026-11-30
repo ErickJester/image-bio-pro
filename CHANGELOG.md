@@ -2,7 +2,11 @@
 
 Las reglas para numerar las versiones están en [`docs/versionado.md`](docs/versionado.md). Cada commit de `main` que cambia el sitio es una versión. Los que solo tocan guiones, mazos o documentos no llevan versión.
 
-**En producción: 1.0.0.** El repositorio va en 1.16.2.
+**En producción: 1.0.0.** El repositorio va en 1.16.3.
+
+## 1.16.3 (30 de noviembre de 2026)
+
+- Nosotros: dejan de mostrarse en el equipo el Dr. Saúl Jiménez Jiménez, el Dr. Juan Villegas Cortez, Gerardo Mejía Hernández y el Biól. Isaac Emanuel Mani Arellano. Sus fichas quedan comentadas en `app/sitio.py` y sus fotos se conservan. Los demás integrantes se mantienen.
 
 ## 1.16.2 (8 de noviembre de 2026)
 
